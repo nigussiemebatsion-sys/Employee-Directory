@@ -24,10 +24,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Enter') filterEmployees();
   });
 });
-// Dark mode button
+
 var darkModeButton = document.querySelector(".dark-mode-btn");
 
 darkModeButton.addEventListener("click", function() {
-  // toggle() adds the class if it's missing, removes it if it's there
+
   document.body.classList.toggle("dark");
 });
